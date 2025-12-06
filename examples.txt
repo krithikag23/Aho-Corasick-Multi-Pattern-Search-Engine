@@ -1,0 +1,14 @@
+ushers hacked the system and she knows his secret hidden in the root directory.
+he thought she would never discover the virus signature. 
+her login attempts were flagged, and the firewall reported suspicious packets.
+the hacker tried to escalate privileges, but the admin noticed something off.
+he believed that by using a backdoor, he could read confidential data.
+they deployed an antivirus tool that scanned every folder and the root partition.
+she checked the logs and found a hidden process silently running in the background.
+it wasn’t clear whether the breach was his mistake or hers.
+a virus tried to inject malicious code into the kernel, but the system rejected it.
+the root password was changed after the forensic investigation concluded.
+she warned him not to ignore the security patches.
+he responded by hardening file permissions and isolating his critical keys.
+together, they traced the intruder’s footprint across the network flow records.
+she finally located a malware script disguised as a harmless backup in the root folder.
