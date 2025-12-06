@@ -33,3 +33,21 @@ class AhoCorasick:
         self.fail.append(0)
         self.output.append([])
         return len(self.next) - 1      
+    
+
+    def add_pattern(self, pattern: str) -> None:
+        """
+        Add a pattern to the trie (must call build() later).
+        """
+        if not pattern:
+            return
+
+        state = 0
+        for ch in pattern:
+            if self.next[state][ch] == -1:
+                self.next[state][ch] = self._create_node()
+            state = self.next[state][ch]
+
+        pattern_id = len(self.patterns)
+        self.patterns.append(pattern)
+        self.output[state].append(pattern_id)
