@@ -16,3 +16,13 @@ class AhoCorasick:
         ac.build()
         matches = ac.search("ushers")
     """
+
+    def __init__(self):
+        # Each node: { 'next': {char: state}, 'fail': int, 'output': [pattern_ids] }
+        self.next: List[Dict[str, int]] = []
+        self.fail: List[int] = []
+        self.output: List[List[int]] = []
+        self.patterns: List[str] = []
+
+        # Create root node (state 0)
+        self._create_node() 
