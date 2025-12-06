@@ -25,4 +25,11 @@ class AhoCorasick:
         self.patterns: List[str] = []
 
         # Create root node (state 0)
-        self._create_node() 
+        self._create_node()
+
+
+    def _create_node(self) -> int:
+        self.next.append(defaultdict(lambda: -1))
+        self.fail.append(0)
+        self.output.append([])
+        return len(self.next) - 1      
