@@ -1,2 +1,2 @@
-# Aho–Corasick Multi-Pattern Search Engine
+# 💥 Aho–Corasick Multi-Pattern Search Engine
 
